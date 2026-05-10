@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hero Page</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f6f4ff;
+        }
+
+        /* HERO */
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 60px 10%;
+            min-height: 100vh;
+            background: linear-gradient(to right, #6c5ce7, #a29bfe);
+            color: white;
+        }
+
+        /* TEXT */
+        .hero-text {
+            max-width: 500px;
+        }
+
+        .hero-text h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        /* BUTTON */
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: white;
+            color: #6c5ce7;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+
+        /* IMAGE */
+        .hero img {
+            width: 300px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        }
+
+        /* MOBILE */
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding: 40px 20px;
+            }
+
+            .hero img {
+                width: 200px;
+                margin-top: 25px;
+            }
+
+            .hero-text h1 {
+                font-size: 28px;
+            }
+
+            .hero-text p {
+                font-size: 16px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="hero">
+
+    <!-- TEXT -->
+    <div class="hero-text">
+        <h1>Hello, I'm Tejaswini</h1>
+        <p>
+            I am an Information Science student passionate about web development and creating beautiful and useful applications.
+        </p>
+        <a href="#" class="btn">View My Work</a>
+    </div>
+
+    <!-- IMAGE -->
+    <img src="C:\Users\USER\OneDrive\Pictures\me.jpg" alt="My Photo">
+
+</div>
+
+</body>
+</html>
